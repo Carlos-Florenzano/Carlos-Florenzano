@@ -1,7 +1,7 @@
 ![DeepSeek](https://img.shields.io/badge/DeepSeek-%235786FE.svg?style=for-the-badge&logo=deepseek&logoColor=white) ![Google Gemini](https://img.shields.io/badge/google%20gemini-%238E75B2.svg?style=for-the-badge&logo=google%20gemini&logoColor=white)
 ---
 
-### Sobre o Perfil
+### Sobre o Perfil:
 
 Neste perfil, **desenvolvo diferentes ferramentas** e organizo outras coisas que não necessariamente são somente sobre desenvolvimento.
 Portanto, aqui também ficam **estudos pessoais, pesquisas** e outras coisas relacionadas.
