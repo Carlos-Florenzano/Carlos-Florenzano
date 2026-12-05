@@ -1,6 +1,6 @@
 ### Stack e Ferramentas:
 
-[![My Skills](https://skillicons.dev/icons?i=c,cs,cpp,dotnet,ts,react,html,css,figma&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=c,cs,cpp,dotnet,ts,react,html,css&theme=dark)](https://skillicons.dev)
 
 ---
 
