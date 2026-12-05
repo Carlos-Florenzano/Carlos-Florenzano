@@ -14,7 +14,7 @@ Além disso, possuo projetos pessoais em andamento (que ainda estão com visibil
 
 ### Ferramentas Utilizadas em Meus Projetos:
 
-[![My Skills](https://skillicons.dev/icons?i=c,cs,cpp,dotnet,ts,react,html,css,sqlite&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=c,cs,cpp,dotnet,ts,react,sqlite&theme=dark)](https://skillicons.dev)
 
 ---
 
