@@ -10,7 +10,7 @@ Portanto, aqui também ficam **estudos pessoais, pesquisas** e outras coisas rel
 
 ### Sobre Mim:
 
-Sigo realizando **estágio em TI no INSS**, sou fundador do **sofware Portfy** (que atualmente está em desenvolvimento).
+Sigo realizando **estágio em TI no INSS**, sou fundador do sofware **Portfy** (que atualmente está em desenvolvimento).
 Além disso, possuo **projetos pessoais** em andamento (que ainda estão com visibilidade privada), dentre eles uma **distribuição Linux** e meu projeto do desenvolvimento de um **computador fotônico híbrido**.
 
 ---
