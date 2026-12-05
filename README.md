@@ -3,8 +3,8 @@
 
 ### Sobre o Perfil
 
-Neste perfil, desenvolvo diferentes ferramentas e organizo outras coisas que não necessariamente são somente sobre desenvolvimento.
-Portanto, aqui também ficam estudos pessoais, pesquisas e outras coisas relacionadas.
+Neste perfil, **desenvolvo diferentes ferramentas** e organizo outras coisas que não necessariamente são somente sobre desenvolvimento.
+Portanto, aqui também ficam **estudos pessoais, pesquisas** e outras coisas relacionadas.
 
 ---
 
