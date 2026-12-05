@@ -1,6 +1,13 @@
+### Sobre
+
+Neste perfil, desenvolvo diferentes ferramentas e organizo outras coisas que não necessariamente são só sobre desenvolvimento.
+Portanto, aqui também ficam estudos pessoais, pesquisas e outras coisas relacionadas.
+
+---
+
 ### Stack e Ferramentas:
 
-[![My Skills](https://skillicons.dev/icons?i=c,cs,cpp,dotnet,ts,react,html,css&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=c,cs,cpp,dotnet,ts,react,html,css,sqlite&theme=dark)](https://skillicons.dev)
 
 ---
 
